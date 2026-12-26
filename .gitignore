@@ -1,0 +1,9 @@
+.work/
+**/.work/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.log
+prompt.txt
+.DS_Store
+Thumbs.db
